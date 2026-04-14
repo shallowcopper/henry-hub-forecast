@@ -1,2 +1,2 @@
-# henry-hub-forecast
-Forecasting model for Henry Hub Gas Data
+# Henry Hub Forecast
+Forecasting model for Henry Hub Natural Gas Data
