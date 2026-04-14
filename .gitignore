@@ -1,0 +1,5 @@
+# .gitignore
+__pycache__/
+*.pyc
+.env
+henry_hub_dashboard.html
